@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAHBAR EDUCATIONS & ENGINEERING</title>
+    <style>
+        :root {
+            --bg-color: #0A0E1C;
+            --card-bg: #151C36;
+            --card-border: #2D3A64;
+            --text-main: #F3F6FF;
+            --text-muted: #96A4C8;
+            --accent-cyan: #2EE8C8;
+            --accent-glow: #6CF7DF;
+            --accent-purple: #9B7BFF;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #101830 0%, #090D1A 100%);
+            border-bottom: 1px solid var(--card-border);
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            margin-bottom: 0.8rem;
+            text-shadow: 0 0 25px rgba(46, 232, 200, 0.35);
+        }
+
+        p.tagline {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .feature-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent-cyan);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-title {
+            font-size: 1.2rem;
+            color: var(--accent-cyan);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .feature-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, rgba(46, 232, 200, 0.1) 0%, rgba(155, 123, 255, 0.1) 100%);
+            border: 1px solid var(--accent-cyan);
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--accent-cyan);
+            color: #0A0E1C;
+            font-weight: 700;
+            padding: 0.9rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 1.2rem;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-glow);
+            transform: scale(1.03);
+        }
+
+        footer {
+            border-top: 1px solid var(--card-border);
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            background: #070E1C;
+        }
+
+        footer a {
+            color: var(--accent-cyan);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>RAHBAR EDUCATIONS & ENGINEERING</h1>
+        <p class="tagline">Building modern, offline, and privacy-first digital experiences</p>
+    </header>
+
+    <div class="container">
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚫</div>
+                <div class="feature-title">Zero Data Collection</div>
+                <div class="feature-desc">We do not track, collect, or transmit any user data or personal information.</div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-title">100% Offline</div>
+                <div class="feature-desc">Our apps function completely offline without requiring internet connection.</div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <div class="feature-title">100% Ad-Free</div>
+                <div class="feature-desc">Enjoy a clean, distraction-free experience with zero third-party advertisements.</div>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <h2>Privacy & Data Transparency</h2>
+            <p style="color: var(--text-muted); margin-top: 0.5rem;">Read our full Privacy Policy for all mobile applications published by Rahbar Educations & Engineering.</p>
+            <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.95rem;">Support Email: <a href="mailto:rehmanakhtarali11@gmail.com" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600;">rehmanakhtarali11@gmail.com</a></p>
+            <a href="privacy_policy.html" class="cta-btn">Read Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 RAHBAR EDUCATIONS & ENGINEERING. All rights reserved. | <a href="privacy_policy.html">Privacy Policy</a></p>
+    </footer>
+
+</body>
+</html>
